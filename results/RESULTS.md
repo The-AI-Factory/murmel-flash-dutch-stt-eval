@@ -1,6 +1,5 @@
 | Model | Publisher | FLEURS nl_nl | Common Voice 17.0 nl | Multilingual LibriSpeech Dutch | VoxPopuli nl | Average | Pooled | RTFx |
 |---|---|---|---|---|---|---|---|---|
-| theaifactorybv/murmel-flash-l-v5 | The AI Factory | 7.77 | 3.68 | 7.52 | 9.41 | **7.09** | 6.22 | 30 |
 | theaifactorybv/murmel-flash-l-v7 | The AI Factory | 6.56 | 3.95 | 8.47 | 9.51 | **7.12** | 6.76 | 25 |
 | nvidia/canary-1b-v2 | NVIDIA | 6.04 | 4.38 | 9.77 | 11.20 | **7.85** | 7.70 | 16 |
 | Reson8/Rumble-2-Flash | Reson8 | 7.19 | 3.85 | 8.58 | 12.30 | **7.98** | 7.06 | 11 |

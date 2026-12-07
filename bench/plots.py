@@ -81,9 +81,6 @@ def save(fig, name, out: Path):
     print("wrote", out / name)
 
 
-TABLE_ONLY = {"theaifactorybv/murmel-flash-l-v5"}   # the large model of an earlier generation: in the table, not in the charts
-
-
 def load():
     table = json.loads((RES / "results.json").read_text())
     params = {"theaifactorybv/murmel-flash-l-v7": 397.0}   # extra results, not in models.txt
@@ -93,8 +90,6 @@ def load():
             params[p[1]] = float(p[2])
     rows = []
     for model, v in table.items():
-        if model in TABLE_ONLY:
-            continue
         short = model.split("/")[-1]
         rows.append({"model": model, "name": NAMES.get(short, short), "wer": v["avg_wer"], "rtfx": v["rtfx"],
                      "params": params.get(model), "medium": "murmel-flash-m" in model, "n_sets": len(v["sets"]),
