@@ -19,6 +19,7 @@ from .sets import SETS
 
 ROOT = Path(__file__).resolve().parents[1]
 RES = ROOT / "results"
+NOT_LISTED = {"murmel-flash-l-v5"}   # the large model of an earlier generation: per-clip results kept, not in the table or the charts
 PUBLISHER = {"theaifactorybv": "The AI Factory", "openai": "OpenAI", "nvidia": "NVIDIA", "mistralai": "Mistral AI", "Reson8": "Reson8"}
 
 
@@ -40,7 +41,7 @@ def main():
     for d in sorted(p for p in RES.iterdir() if p.is_dir()):
         run = json.loads((d / "run.json").read_text()) if (d / "run.json").exists() else {}
         sets = {s: score(d / f"{s}.jsonl") for s in SETS if (d / f"{s}.jsonl").exists()}
-        if not sets:
+        if not sets or d.name in NOT_LISTED:
             continue
         a = sum(v["audio_s"] for v in sets.values()); c = sum(v["compute_s"] for v in sets.values())
         table[run.get("model", d.name)] = {"sets": sets, "avg_wer": sum(v["wer"] for v in sets.values()) / len(sets),

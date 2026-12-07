@@ -14,7 +14,6 @@ next to Whisper, NVIDIA Parakeet and Canary, Mistral Voxtral and Reson8 Rumble. 
 
 | Model | Publisher | FLEURS nl_nl | Common Voice 17.0 nl | Multilingual LibriSpeech Dutch | VoxPopuli nl | Average | Pooled | RTFx |
 |---|---|---|---|---|---|---|---|---|
-| murmel-flash-l-v5 ¹ ² | The AI Factory | 7.77 | 3.68 | 7.52 | 9.41 | **7.09** | 6.22 | 30 |
 | murmel-flash-l-v7 ¹ | The AI Factory | 6.56 | 3.95 | 8.47 | 9.51 | **7.12** | 6.76 | 25 |
 | nvidia/canary-1b-v2 | NVIDIA | 6.04 | 4.38 | 9.77 | 11.20 | **7.85** | 7.70 | 16 |
 | Reson8/Rumble-2-Flash | Reson8 | 7.19 | 3.85 | 8.58 | 12.30 | **7.98** | 7.06 | 11 |
@@ -29,10 +28,8 @@ WER in %, normalised (lowercase, no punctuation, digits as Dutch words, fillers 
 mean of the four sets (each counts equally); Pooled = all words of all sets together, where Common Voice
 weighs most. RTFx = seconds of audio per second of compute, one clip at a time on one A100 40GB; higher is faster.
 
-¹ The larger murmel-flash models (397M parameters), benchmarked the same way for reference; not available as open
-weights, so they are not in `models.txt` and `run_all.sh` does not run them.
-
-² The large model of an earlier generation: in the table, not in the charts.
+¹ The larger murmel-flash model (397M parameters), benchmarked the same way for reference; not available as open
+weights, so it is not in `models.txt` and `run_all.sh` does not run it.
 
 The murmel-flash v7 rows were run with the development version of the package; release 7.0.0 of the package gives the
 same transcripts.
