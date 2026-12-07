@@ -1,0 +1,26 @@
+{
+  "model": "Reson8/Rumble-2-Flash",
+  "backend": "rumble",
+  "settings": {
+    "language": "Dutch",
+    "num_beams": 1,
+    "dtype": "torch.bfloat16",
+    "filler": false,
+    "verbatim": true,
+    "digits": true,
+    "max_new_tokens": "14 per second of audio + 32, at most 2048"
+  },
+  "hardware": {
+    "python": "3.11.17",
+    "machine": "x86_64",
+    "cpu": "x86_64",
+    "torch": "2.15.0+cu132",
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "cuda": "13.2"
+  },
+  "versions": {
+    "transformers": "5.24.1"
+  },
+  "date": "2026-11-25",
+  "max_clips": 0
+}

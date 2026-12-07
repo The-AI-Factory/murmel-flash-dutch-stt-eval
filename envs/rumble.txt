@@ -1,0 +1,4 @@
+# Qwen3-ASR is part of transformers from 5.21
+torch
+transformers>=5.21
+accelerate

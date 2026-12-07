@@ -1,4 +1,81 @@
 {
+  "Reson8/Rumble-2-Flash": {
+    "sets": {
+      "fleurs": {
+        "clips": 364,
+        "wer": 7.188517669762392,
+        "errors": 596,
+        "words": 8291,
+        "audio_s": 3461.7,
+        "compute_s": 330.5885,
+        "subs": 436,
+        "dels": 58,
+        "ins": 102
+      },
+      "common_voice": {
+        "clips": 11266,
+        "wer": 3.847465056250913,
+        "errors": 3950,
+        "words": 102665,
+        "audio_s": 54710.18,
+        "compute_s": 4166.1046,
+        "subs": 2950,
+        "dels": 517,
+        "ins": 483
+      },
+      "mls": {
+        "clips": 3075,
+        "wer": 8.581607485416749,
+        "errors": 10960,
+        "words": 127715,
+        "audio_s": 45938.0,
+        "compute_s": 4480.8883,
+        "subs": 8571,
+        "dels": 1463,
+        "ins": 926
+      },
+      "voxpopuli": {
+        "clips": 1137,
+        "wer": 12.301232455969831,
+        "errors": 3164,
+        "words": 25721,
+        "audio_s": 9505.583,
+        "compute_s": 938.6487,
+        "subs": 1285,
+        "dels": 1129,
+        "ins": 750
+      }
+    },
+    "avg_wer": 7.979705666849972,
+    "pooled_wer": 7.061484462464825,
+    "rtfx": 11.45752587971915,
+    "run": {
+      "model": "Reson8/Rumble-2-Flash",
+      "backend": "rumble",
+      "settings": {
+        "language": "Dutch",
+        "num_beams": 1,
+        "dtype": "torch.bfloat16",
+        "filler": false,
+        "verbatim": true,
+        "digits": true,
+        "max_new_tokens": "14 per second of audio + 32, at most 2048"
+      },
+      "hardware": {
+        "python": "3.11.17",
+        "machine": "x86_64",
+        "cpu": "x86_64",
+        "torch": "2.15.0+cu132",
+        "gpu": "NVIDIA A100-SXM4-40GB",
+        "cuda": "13.2"
+      },
+      "versions": {
+        "transformers": "5.24.1"
+      },
+      "date": "2026-11-25",
+      "max_clips": 0
+    }
+  },
   "mistralai/Voxtral-Mini-3B-2507": {
     "sets": {
       "fleurs": {
@@ -6,8 +83,8 @@
         "wer": 5.801471475093475,
         "errors": 481,
         "words": 8291,
-        "audio_s": 3461.699999999999,
-        "compute_s": 487.11129999999986,
+        "audio_s": 3461.7,
+        "compute_s": 487.1113,
         "subs": 361,
         "dels": 54,
         "ins": 66
@@ -17,8 +94,8 @@
         "wer": 5.018263283494862,
         "errors": 5152,
         "words": 102665,
-        "audio_s": 54710.18000000079,
-        "compute_s": 6478.5797000000275,
+        "audio_s": 54710.18,
+        "compute_s": 6478.5797,
         "subs": 3933,
         "dels": 522,
         "ins": 697
@@ -28,8 +105,8 @@
         "wer": 9.832047919195084,
         "errors": 12557,
         "words": 127715,
-        "audio_s": 45937.99999999998,
-        "compute_s": 6820.769799999997,
+        "audio_s": 45938.0,
+        "compute_s": 6820.7698,
         "subs": 9733,
         "dels": 998,
         "ins": 1826
@@ -39,16 +116,16 @@
         "wer": 14.05466350452937,
         "errors": 3615,
         "words": 25721,
-        "audio_s": 9505.582999999999,
-        "compute_s": 1385.4701000000023,
+        "audio_s": 9505.583,
+        "compute_s": 1385.4701,
         "subs": 1466,
         "dels": 1306,
         "ins": 843
       }
     },
-    "avg_wer": 8.676611545578199,
+    "avg_wer": 8.676611545578197,
     "pooled_wer": 8.247223819177584,
-    "rtfx": 7.488530217337106,
+    "rtfx": 7.48853021733707,
     "run": {
       "model": "mistralai/Voxtral-Mini-3B-2507",
       "backend": "voxtral",
@@ -80,8 +157,8 @@
         "wer": 6.042696900253286,
         "errors": 501,
         "words": 8291,
-        "audio_s": 3461.699999999999,
-        "compute_s": 229.8000000000002,
+        "audio_s": 3461.7,
+        "compute_s": 229.8,
         "subs": 364,
         "dels": 64,
         "ins": 73
@@ -91,7 +168,7 @@
         "wer": 4.3783178298348995,
         "errors": 4495,
         "words": 102665,
-        "audio_s": 54710.18000000079,
+        "audio_s": 54710.18,
         "compute_s": 3407.2779,
         "subs": 3426,
         "dels": 527,
@@ -102,8 +179,8 @@
         "wer": 9.771757428649728,
         "errors": 12480,
         "words": 127715,
-        "audio_s": 45937.99999999998,
-        "compute_s": 2958.1107000000075,
+        "audio_s": 45938.0,
+        "compute_s": 2958.1107,
         "subs": 9730,
         "dels": 1454,
         "ins": 1296
@@ -113,8 +190,8 @@
         "wer": 11.204852066404882,
         "errors": 2882,
         "words": 25721,
-        "audio_s": 9505.582999999999,
-        "compute_s": 651.3889000000004,
+        "audio_s": 9505.583,
+        "compute_s": 651.3889,
         "subs": 1442,
         "dels": 806,
         "ins": 634
@@ -122,7 +199,7 @@
     },
     "avg_wer": 7.849406056285699,
     "pooled_wer": 7.699930406366304,
-    "rtfx": 15.678499677951505,
+    "rtfx": 15.678499677951418,
     "run": {
       "model": "nvidia/canary-1b-v2",
       "backend": "nemo",
@@ -153,8 +230,8 @@
         "wer": 7.767458690145941,
         "errors": 644,
         "words": 8291,
-        "audio_s": 3461.699999999999,
-        "compute_s": 119.26999999999998,
+        "audio_s": 3461.7,
+        "compute_s": 119.27,
         "subs": 449,
         "dels": 85,
         "ins": 110
@@ -164,8 +241,8 @@
         "wer": 3.6760337018458094,
         "errors": 3774,
         "words": 102665,
-        "audio_s": 54710.18000000079,
-        "compute_s": 1794.842299999999,
+        "audio_s": 54710.18,
+        "compute_s": 1794.8423,
         "subs": 2787,
         "dels": 529,
         "ins": 458
@@ -175,8 +252,8 @@
         "wer": 7.522217437262656,
         "errors": 9607,
         "words": 127715,
-        "audio_s": 45937.99999999998,
-        "compute_s": 1525.106099999996,
+        "audio_s": 45938.0,
+        "compute_s": 1525.1061,
         "subs": 7689,
         "dels": 1205,
         "ins": 713
@@ -186,16 +263,16 @@
         "wer": 9.408654406904864,
         "errors": 2420,
         "words": 25721,
-        "audio_s": 9505.582999999999,
-        "compute_s": 308.1349999999994,
+        "audio_s": 9505.583,
+        "compute_s": 308.135,
         "subs": 1138,
         "dels": 828,
         "ins": 454
       }
     },
-    "avg_wer": 7.093591059039818,
+    "avg_wer": 7.0935910590398175,
     "pooled_wer": 6.219931011528336,
-    "rtfx": 30.318854634847337,
+    "rtfx": 30.318854634847092,
     "run": {
       "model": "theaifactorybv/murmel-flash-l-v5",
       "backend": "murmel",
@@ -219,6 +296,79 @@
       "max_clips": 0
     }
   },
+  "theaifactorybv/murmel-flash-l-v7": {
+    "sets": {
+      "fleurs": {
+        "clips": 364,
+        "wer": 6.561331564346882,
+        "errors": 544,
+        "words": 8291,
+        "audio_s": 3461.7,
+        "compute_s": 146.8541,
+        "subs": 395,
+        "dels": 61,
+        "ins": 88
+      },
+      "common_voice": {
+        "clips": 11266,
+        "wer": 3.94973944382214,
+        "errors": 4055,
+        "words": 102665,
+        "audio_s": 54710.18,
+        "compute_s": 2154.0784,
+        "subs": 3035,
+        "dels": 564,
+        "ins": 456
+      },
+      "mls": {
+        "clips": 3075,
+        "wer": 8.471988411697922,
+        "errors": 10820,
+        "words": 127715,
+        "audio_s": 45938.0,
+        "compute_s": 1932.8547,
+        "subs": 8848,
+        "dels": 1049,
+        "ins": 923
+      },
+      "voxpopuli": {
+        "clips": 1137,
+        "wer": 9.509739123673263,
+        "errors": 2446,
+        "words": 25721,
+        "audio_s": 9505.583,
+        "compute_s": 381.5099,
+        "subs": 1145,
+        "dels": 856,
+        "ins": 445
+      }
+    },
+    "avg_wer": 7.123199635885052,
+    "pooled_wer": 6.757012315047354,
+    "rtfx": 24.61715043220078,
+    "run": {
+      "model": "theaifactorybv/murmel-flash-l-v7",
+      "backend": "murmel",
+      "settings": {
+        "mode": "beam",
+        "beam": 4,
+        "language_model": null
+      },
+      "hardware": {
+        "python": "3.11.17",
+        "machine": "x86_64",
+        "cpu": "x86_64",
+        "torch": "2.15.0+cu132",
+        "gpu": "NVIDIA A100-SXM4-40GB",
+        "cuda": "13.2"
+      },
+      "versions": {
+        "murmel_flash": "0.1.0"
+      },
+      "date": "2026-12-06",
+      "max_clips": 0
+    }
+  },
   "theaifactorybv/murmel-flash-m-v5": {
     "sets": {
       "fleurs": {
@@ -226,8 +376,8 @@
         "wer": 9.673139548908456,
         "errors": 802,
         "words": 8291,
-        "audio_s": 3461.699999999999,
-        "compute_s": 89.89869999999996,
+        "audio_s": 3461.7,
+        "compute_s": 89.8987,
         "subs": 575,
         "dels": 100,
         "ins": 127
@@ -237,8 +387,8 @@
         "wer": 5.120537671066089,
         "errors": 5257,
         "words": 102665,
-        "audio_s": 54710.18000000079,
-        "compute_s": 1373.151100000005,
+        "audio_s": 54710.18,
+        "compute_s": 1373.1511,
         "subs": 3920,
         "dels": 635,
         "ins": 702
@@ -248,8 +398,8 @@
         "wer": 9.349723994832242,
         "errors": 11941,
         "words": 127715,
-        "audio_s": 45937.99999999998,
-        "compute_s": 1145.7660000000003,
+        "audio_s": 45938.0,
+        "compute_s": 1145.766,
         "subs": 9523,
         "dels": 1408,
         "ins": 1010
@@ -259,8 +409,8 @@
         "wer": 10.641110376734964,
         "errors": 2737,
         "words": 25721,
-        "audio_s": 9505.582999999999,
-        "compute_s": 231.94310000000027,
+        "audio_s": 9505.583,
+        "compute_s": 231.9431,
         "subs": 1290,
         "dels": 963,
         "ins": 484
@@ -268,7 +418,7 @@
     },
     "avg_wer": 8.696127897885438,
     "pooled_wer": 7.843278162728071,
-    "rtfx": 39.99475738683791,
+    "rtfx": 39.99475738683772,
     "run": {
       "model": "theaifactorybv/murmel-flash-m-v5",
       "backend": "murmel",
@@ -292,6 +442,79 @@
       "max_clips": 0
     }
   },
+  "theaifactorybv/murmel-flash-m-v7": {
+    "sets": {
+      "fleurs": {
+        "clips": 364,
+        "wer": 8.044867929079725,
+        "errors": 667,
+        "words": 8291,
+        "audio_s": 3461.7,
+        "compute_s": 107.6048,
+        "subs": 480,
+        "dels": 82,
+        "ins": 105
+      },
+      "common_voice": {
+        "clips": 11266,
+        "wer": 4.905274436273316,
+        "errors": 5036,
+        "words": 102665,
+        "audio_s": 54710.18,
+        "compute_s": 1579.3972,
+        "subs": 3737,
+        "dels": 678,
+        "ins": 621
+      },
+      "mls": {
+        "clips": 3075,
+        "wer": 9.71381591825549,
+        "errors": 12406,
+        "words": 127715,
+        "audio_s": 45938.0,
+        "compute_s": 1408.319,
+        "subs": 10164,
+        "dels": 1149,
+        "ins": 1093
+      },
+      "voxpopuli": {
+        "clips": 1137,
+        "wer": 10.201780646164613,
+        "errors": 2624,
+        "words": 25721,
+        "audio_s": 9505.583,
+        "compute_s": 277.39639999999997,
+        "subs": 1249,
+        "dels": 864,
+        "ins": 511
+      }
+    },
+    "avg_wer": 8.216434732443286,
+    "pooled_wer": 7.841765257647735,
+    "rtfx": 33.68662402607465,
+    "run": {
+      "model": "theaifactorybv/murmel-flash-m-v7",
+      "backend": "murmel",
+      "settings": {
+        "mode": "beam",
+        "beam": 4,
+        "language_model": null
+      },
+      "hardware": {
+        "python": "3.11.17",
+        "machine": "x86_64",
+        "cpu": "x86_64",
+        "torch": "2.15.0+cu132",
+        "gpu": "NVIDIA A100-SXM4-40GB",
+        "cuda": "13.2"
+      },
+      "versions": {
+        "murmel_flash": "0.1.0"
+      },
+      "date": "2026-12-06",
+      "max_clips": 0
+    }
+  },
   "nvidia/parakeet-tdt-0.6b-v3": {
     "sets": {
       "fleurs": {
@@ -299,8 +522,8 @@
         "wer": 7.912193945241828,
         "errors": 656,
         "words": 8291,
-        "audio_s": 3461.699999999999,
-        "compute_s": 26.988599999999995,
+        "audio_s": 3461.7,
+        "compute_s": 26.9886,
         "subs": 487,
         "dels": 85,
         "ins": 84
@@ -310,8 +533,8 @@
         "wer": 4.898456143768567,
         "errors": 5029,
         "words": 102665,
-        "audio_s": 54710.18000000079,
-        "compute_s": 776.6778999999927,
+        "audio_s": 54710.18,
+        "compute_s": 776.6779,
         "subs": 3938,
         "dels": 573,
         "ins": 518
@@ -321,8 +544,8 @@
         "wer": 11.073092432368945,
         "errors": 14142,
         "words": 127715,
-        "audio_s": 45937.99999999998,
-        "compute_s": 241.56950000000037,
+        "audio_s": 45938.0,
+        "compute_s": 241.5695,
         "subs": 11291,
         "dels": 1593,
         "ins": 1258
@@ -332,8 +555,8 @@
         "wer": 11.508106216710082,
         "errors": 2960,
         "words": 25721,
-        "audio_s": 9505.582999999999,
-        "compute_s": 82.28039999999996,
+        "audio_s": 9505.583,
+        "compute_s": 82.2804,
         "subs": 1491,
         "dels": 858,
         "ins": 611
@@ -341,7 +564,7 @@
     },
     "avg_wer": 8.847962184522355,
     "pooled_wer": 8.61864201639989,
-    "rtfx": 100.76612898934461,
+    "rtfx": 100.76612898934331,
     "run": {
       "model": "nvidia/parakeet-tdt-0.6b-v3",
       "backend": "nemo",
@@ -370,7 +593,7 @@
         "wer": 5.560246049933663,
         "errors": 461,
         "words": 8291,
-        "audio_s": 3461.699999999999,
+        "audio_s": 3461.7,
         "compute_s": 464.9399,
         "subs": 335,
         "dels": 47,
@@ -381,8 +604,8 @@
         "wer": 4.226367311157649,
         "errors": 4339,
         "words": 102665,
-        "audio_s": 54710.18000000079,
-        "compute_s": 6217.646400000007,
+        "audio_s": 54710.18,
+        "compute_s": 6217.6464,
         "subs": 3236,
         "dels": 484,
         "ins": 619
@@ -392,8 +615,8 @@
         "wer": 9.817954038288375,
         "errors": 12539,
         "words": 127715,
-        "audio_s": 45937.99999999998,
-        "compute_s": 6136.285600000008,
+        "audio_s": 45938.0,
+        "compute_s": 6136.2856,
         "subs": 10515,
         "dels": 1027,
         "ins": 997
@@ -403,8 +626,8 @@
         "wer": 23.05509117063878,
         "errors": 5930,
         "words": 25721,
-        "audio_s": 9505.582999999999,
-        "compute_s": 1249.0031000000001,
+        "audio_s": 9505.583,
+        "compute_s": 1249.0031,
         "subs": 1456,
         "dels": 3739,
         "ins": 735
@@ -412,7 +635,7 @@
     },
     "avg_wer": 10.664914642504616,
     "pooled_wer": 8.80094707858029,
-    "rtfx": 8.076234896883902,
+    "rtfx": 8.076234896883857,
     "run": {
       "model": "openai/whisper-large-v3",
       "backend": "whisper",
@@ -444,7 +667,7 @@
         "wer": 6.030635628995296,
         "errors": 500,
         "words": 8291,
-        "audio_s": 3461.699999999999,
+        "audio_s": 3461.7,
         "compute_s": 98.2786,
         "subs": 366,
         "dels": 50,
@@ -455,8 +678,8 @@
         "wer": 5.818925631909609,
         "errors": 5974,
         "words": 102665,
-        "audio_s": 54710.18000000079,
-        "compute_s": 1488.0235999999977,
+        "audio_s": 54710.18,
+        "compute_s": 1488.0236,
         "subs": 4592,
         "dels": 626,
         "ins": 756
@@ -466,8 +689,8 @@
         "wer": 9.596366910699604,
         "errors": 12256,
         "words": 127715,
-        "audio_s": 45937.99999999998,
-        "compute_s": 1232.9684000000004,
+        "audio_s": 45938.0,
+        "compute_s": 1232.9684,
         "subs": 9640,
         "dels": 1246,
         "ins": 1370
@@ -477,16 +700,16 @@
         "wer": 28.38147816958905,
         "errors": 7300,
         "words": 25721,
-        "audio_s": 9505.582999999999,
+        "audio_s": 9505.583,
         "compute_s": 259.6396,
         "subs": 1615,
         "dels": 4600,
         "ins": 1085
       }
     },
-    "avg_wer": 12.456851585298391,
+    "avg_wer": 12.45685158529839,
     "pooled_wer": 9.845229810281703,
-    "rtfx": 36.901194130313,
+    "rtfx": 36.90119413031274,
     "run": {
       "model": "openai/whisper-large-v3-turbo",
       "backend": "whisper",
