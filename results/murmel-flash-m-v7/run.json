@@ -1,0 +1,22 @@
+{
+  "model": "theaifactorybv/murmel-flash-m-v7",
+  "backend": "murmel",
+  "settings": {
+    "mode": "beam",
+    "beam": 4,
+    "language_model": null
+  },
+  "hardware": {
+    "python": "3.11.17",
+    "machine": "x86_64",
+    "cpu": "x86_64",
+    "torch": "2.15.0+cu132",
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "cuda": "13.2"
+  },
+  "versions": {
+    "murmel_flash": "0.1.0"
+  },
+  "date": "2026-12-06",
+  "max_clips": 0
+}

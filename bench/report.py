@@ -19,7 +19,7 @@ from .sets import SETS
 
 ROOT = Path(__file__).resolve().parents[1]
 RES = ROOT / "results"
-PUBLISHER = {"theaifactorybv": "The AI Factory", "openai": "OpenAI", "nvidia": "NVIDIA", "mistralai": "Mistral AI"}
+PUBLISHER = {"theaifactorybv": "The AI Factory", "openai": "OpenAI", "nvidia": "NVIDIA", "mistralai": "Mistral AI", "Reson8": "Reson8"}
 
 
 def score(f: Path) -> dict:

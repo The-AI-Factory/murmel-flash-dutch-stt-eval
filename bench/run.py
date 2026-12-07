@@ -52,7 +52,7 @@ def sync():
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--backend", required=True, choices=["murmel", "whisper", "nemo", "voxtral"])
+    ap.add_argument("--backend", required=True, choices=["murmel", "whisper", "nemo", "voxtral", "rumble"])
     ap.add_argument("--model", required=True)
     ap.add_argument("--sets", nargs="+", default=list(SETS))
     ap.add_argument("--max-clips", type=int, default=0, help="evenly spaced subset per set (0 = all)")
